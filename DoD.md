@@ -1,5 +1,6 @@
 - [ ] Code committed and pushed
-- [ ] Tests are added/updated
+- [ ] Issue number is included in the PR for traceability
+- [ ] Tests are added/updated (coverage?)
 - [ ] CI is Green
     - no linting errors
     - code style check
@@ -8,7 +9,7 @@
 - [ ] Review
     - code
     - manual
-    - docs
+    - docs/readme
 - [ ] Risk Analysis ?
 - [ ] Architecture ?
 
