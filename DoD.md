@@ -20,4 +20,15 @@
 - [ ] Risk Analysis ?
 - [ ] Architecture ?
 
+## Sprint Goal
+
+- [ ] Definition of Done for all user stories included in the sprint are met
+- [ ] Product backlog is updated
+- [ ] Functional and Integration tests pass
+- [ ] Performance tests pass
+- [ ] End 2 End tests pass
+- [ ] All bugs are fixed
+- [ ] The sprint is signed off from developers, software architects, project manager, product owner etc.
+
+Adapted from: https://microsoft.github.io/code-with-engineering-playbook/agile-development/team-agreements/definition-of-done/
 
