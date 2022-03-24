@@ -1,5 +1,4 @@
-- [ ] all acceptance criteria are met
-- [ ] 
+- [ ] all acceptance criteria are met 
 - [ ] Code committed and pushed
 - [ ] documentation is written or updated
     - for devs
