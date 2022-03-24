@@ -4,7 +4,7 @@
     - no linting errors
     - code style check
     - all (unit) tests pass
-    - build in clean environment passes
+    - build in clean environment
 - [ ] Review
     - code
     - manual
