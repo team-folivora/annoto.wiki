@@ -4,7 +4,7 @@
 - [ ] documentation is written or updated
     - for devs
     - for users
-- [ ] Issue number is included in the PR for traceability
+- [ ] Issue number is included in the PR for traceability & PR is linked in Issue
 - [ ] Tests are added/updated (coverage?)
 - [ ] CI is Green
     - no linting errors
