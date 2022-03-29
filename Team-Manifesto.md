@@ -1,1 +1,9 @@
-Team Faultier - Motto: **"Wir lösen die Probleme im Schlaf"**
+## Motto
+---
+**"Wir lösen die Probleme im Schlaf"** 🦥
+
+## Team Agreements
+---
+❗
+❗ 
+❗ 
