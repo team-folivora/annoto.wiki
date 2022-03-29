@@ -3,15 +3,15 @@
 
 ## Team Agreements
 ### Honesty
-- who openly speaks about issues of any matter (team/technical)
+- Openly speak about issues of any matter (team/technical)
 
 ### Helpfulness
-- cares about the team in general
-- being proactive
-- gives valuable feedback
-- sharing knowledge & help solving problems
-- who sometimes also does the annoying work / sometimes goes the extra mile
+- Care about the team in general
+- Be proactive
+- Give valuable feedback
+- Share knowledge & help solving problems
+- Sometimes also do the annoying work / go the extra mile
 
 ### Respect
-- values the teamspirit / common experience the highest
-- doesn't judge on a inappropriate level
+- Value the teamspirit / common experience the highest
+- Don't judge on a inappropriate level
